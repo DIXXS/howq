@@ -21,7 +21,7 @@
 ------
 
 Готовый exe (без Python):
-скачать LastSevenDays.exe из Releases и запустить.
+скачать LastSevenDays.exe из исходники и запустить.
 Windows может показать "Windows protected your PC" - это обычное
 предупреждение для неподписанного exe. Нажать "Подробнее" и
 "Выполнить в любом случае".
